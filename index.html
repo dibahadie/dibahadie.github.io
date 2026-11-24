@@ -138,6 +138,13 @@ title: Home
               <div class="row-text">Exploring interactive and real-time experiences at the intersection of motion and sound.</div>
             </div>
           </div>
+          <div class="row">
+            <div class="icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div>
+              <div class="row-title">AI Privacy, Security & Ethics</div>
+              <div class="row-text">Privacy, security, copyright, and ethical agency in machine learning.</div>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -162,7 +169,7 @@ title: Home
 
       <!-- Column 3: Latest Music -->
       <div class="music-home-col">
-        <h2><i class="fa-solid fa-headphones"></i> Latest Music</h2>
+        <h2><i class="fa-solid fa-headphones"></i> Latest of my Music</h2>
         <div class="stack">
           {% for track in site.data.music.items limit:2 %}
             <a href="{{ track.link }}" target="_blank" rel="noopener" class="row music-home-row">
