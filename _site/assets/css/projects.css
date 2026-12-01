@@ -72,3 +72,32 @@
   color: var(--muted);
   transition: all 0.2s ease;
 }
+
+/* Make the entire card clickable while keeping inner buttons interactive */
+.research-card {
+  position: relative;
+  cursor: pointer;
+}
+
+.research-title a.card-stretched-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.research-title a.card-stretched-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* Lift inner buttons above the stretched card overlay */
+.research-links {
+  position: relative;
+  z-index: 2;
+}
+
+.details-pill {
+  margin-left: auto;
+  color: var(--accent-cyan) !important;
+}

@@ -22,6 +22,10 @@ collections:
     output: true
     permalink: /notebooks/:path/
 
+  projects:
+    output: true
+    permalink: /projects/:name/
+
 defaults:
   - scope:
       path: ""

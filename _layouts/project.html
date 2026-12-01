@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {% seo %}
+    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    <link rel="stylesheet" href="{{ '/assets/css/blog-post.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']],
+          processEscapes: true,
+          processEnvironments: true
+        },
+        options: {
+          skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+        }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  </head>
+  <body class="site-wrapper">
+    {% include nav.html %}
+    <main class="container content-area reveal-card">
+      <article class="post-content">
+        <header class="post-header">
+          <a href="{{ '/projects/' | relative_url }}" class="back-link">
+            <i class="fa-solid fa-arrow-left-long"></i> Back to Projects
+          </a>
+          <div class="post-meta" style="color: var(--accent-cyan); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px;">
+            {% if page.venue %}{{ page.venue }} · {% endif %}{{ page.year }}
+          </div>
+          <h1 class="post-title">{{ page.title }}</h1>
+          {% if page.authors %}
+            <div class="post-meta" style="margin-top: 8px;">{{ page.authors }}</div>
+          {% endif %}
+          <div style="display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap;">
+            {% if page.pdf and page.pdf != "" %}
+              <a href="{{ page.pdf | relative_url }}" class="action-pill" target="_blank" rel="noopener">
+                <i class="fa-solid fa-file-pdf"></i> PDF
+              </a>
+            {% endif %}
+            {% if page.code and page.code != "" %}
+              <a href="{{ page.code }}" class="action-pill" target="_blank" rel="noopener">
+                <i class="fa-solid fa-code"></i> Code
+              </a>
+            {% endif %}
+            {% if page.demo and page.demo != "" %}
+              <a href="{{ page.demo }}" class="action-pill" target="_blank" rel="noopener">
+                <i class="fa-solid fa-headphones"></i> Audio Demo
+              </a>
+            {% endif %}
+          </div>
+        </header>
+        <div class="post-body">
+          {{ content }}
+        </div>
+      </article>
+    </main>
+    {% include footer.html %}
+  </body>
+</html>

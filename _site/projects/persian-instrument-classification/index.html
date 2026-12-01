@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Persian Musical Instruments Classification Using Polyphonic Data Augmentation | Diba Hadi Esfangereh</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Persian Musical Instruments Classification Using Polyphonic Data Augmentation" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Overview" />
+<meta property="og:description" content="Overview" />
+<link rel="canonical" href="http://localhost:4000/projects/persian-instrument-classification/" />
+<meta property="og:url" content="http://localhost:4000/projects/persian-instrument-classification/" />
+<meta property="og:site_name" content="Diba Hadi Esfangereh" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="Persian Musical Instruments Classification Using Polyphonic Data Augmentation" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Overview","headline":"Persian Musical Instruments Classification Using Polyphonic Data Augmentation","url":"http://localhost:4000/projects/persian-instrument-classification/"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="stylesheet" href="/assets/css/main.css?v=1796132400">
+    <link rel="stylesheet" href="/assets/css/blog-post.css?v=1796132400">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']],
+          processEscapes: true,
+          processEnvironments: true
+        },
+        options: {
+          skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+        }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  </head>
+  <body class="site-wrapper">
+    <nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="/">Diba Hadi Esfangereh</a>
+    <div class="nav-links">
+      <a href="/" class="">Home</a>
+      <a href="/projects/" class="active">Projects</a>
+      <a href="/blog/" class="">Blog</a>
+      <a href="/music/" class="">My Music</a>
+      <!-- <a href="/notebooks/" class="">Notebooks</a> -->
+      <a href="/contact/" class="">Contact</a>
+      <a href="/cv/" class="">CV</a>
+    </div>
+  </div>
+</nav>
+
+    <main class="container content-area reveal-card">
+      <article class="post-content">
+        <header class="post-header">
+          <a href="/projects/" class="back-link">
+            <i class="fa-solid fa-arrow-left-long"></i> Back to Projects
+          </a>
+          <div class="post-meta" style="color: var(--accent-cyan); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px;">
+            NeurIPS 2025 Workshop on AI for Music · 2025
+          </div>
+          <h1 class="post-title">Persian Musical Instruments Classification Using Polyphonic Data Augmentation</h1>
+          
+            <div class="post-meta" style="margin-top: 8px;">Diba Hadi Esfangereh*, Mohammad Hossein Sameti*, Sepehr Harfi Moridani, Leili Javidpour, Mahdieh Soleymani Baghshah (*Equal contribution)</div>
+          
+          <div style="display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap;">
+            
+              <a href="https://arxiv.org/pdf/2511.05717" class="action-pill" target="_blank" rel="noopener">
+                <i class="fa-solid fa-file-pdf"></i> PDF
+              </a>
+            
+            
+              <a href="https://github.com/dibahadie" class="action-pill" target="_blank" rel="noopener">
+                <i class="fa-solid fa-code"></i> Code
+              </a>
+            
+            
+          </div>
+        </header>
+        <div class="post-body">
+          <h2 id="overview">Overview</h2>
+
+<p>Musical instrument classification underpins core music information retrieval (MIR) tasks—including automatic transcription, recommendation, and text-to-music captioning—yet research remains heavily skewed toward Western instruments and monophonic recordings. Persian classical and traditional music features microtonal nuances, rich ornamentation, and heterophonic textures grounded in the <strong>Dastgah</strong> modal system, posing unique challenges for models trained solely on Western datasets.</p>
+
+<p>To bridge this gap, we introduce a publicly available dataset of <strong>16,797 monophonic 5-second clips</strong> across <strong>10 classes</strong>—seven traditional Persian instruments (<strong>Ney, Tar, Santur, Kamancheh, Sitar, Tonbak, Daaf</strong>), two widely adopted non-Persian instruments (<strong>Violin, Piano</strong>), and traditional Persian vocals (<strong>Avaz</strong>)—and propose a culturally grounded polyphonic mixing pipeline to train multi-label classifiers that generalize to authentic, unedited Persian recordings.</p>
+
+<hr />
+
+<h2 id="key-contributions">Key Contributions</h2>
+
+<ol>
+  <li><strong>Curated Persian Instrument Dataset:</strong> 16,797 silence-trimmed, 5-second solo recordings spanning 9 instruments plus <em>Avaz</em> (vocals), annotated across seven canonical Persian <em>dastgahs</em> (<em>Nava, Shur, Homayoon, Segah, Rast-Panjgah, Mahur, Chahargah</em>).</li>
+  <li><strong>Culturally Informed Polyphonic Augmentation:</strong> A synthesis pipeline that generates realistic ensemble textures (~50,000 polyphonic mixtures) by pairing instrument combination priors (small ensembles, orchestral, vocal, and random) with shared <em>dastgah</em> and beat-tracked tempo alignment.</li>
+  <li><strong>Out-of-Distribution Real-World Evaluation:</strong> Benchmarking on 491 manually verified, 5-second segments extracted from authentic polyphonic Persian music recordings.</li>
+</ol>
+
+<hr />
+
+<h2 id="methodology">Methodology</h2>
+
+<h3 id="1-polyphonic-dataset-construction-pipeline">1. Polyphonic Dataset Construction Pipeline</h3>
+<p>Rather than mixing arbitrary solo clips—which creates unnatural tonal clashes and rhythmic drift—our augmentation pipeline enforces musical coherence along two axes:</p>
+
+<ul>
+  <li><strong>Modal Alignment (<em>Dastgah</em>):</strong> A target <em>dastgah</em> is sampled first, and all pitched instruments are drawn exclusively from recordings in that modal system (percussive instruments <em>Tonbak</em> and <em>Daaf</em> are dastgah-agnostic).</li>
+  <li><strong>Ensemble Combination Priors:</strong> Mixtures are balanced across five structural partitions—small ensembles (e.g., <code class="language-plaintext highlighter-rouge">[tar, tonbak]</code>), medium ensembles (e.g., <code class="language-plaintext highlighter-rouge">[tar, kamancheh, santur, tonbak]</code>), orchestral textures, vocal accompaniments (<em>Avaz</em> + instruments), and random combinations.</li>
+  <li><strong>Tempo Alignment (<code class="language-plaintext highlighter-rouge">librosa</code>):</strong> Tempo (BPM) is estimated for each selected clip; one clip’s tempo serves as the baseline, and the remaining clips are time-stretched to match before mixing.</li>
+</ul>
+
+<h3 id="2-model-architecture--training">2. Model Architecture &amp; Training</h3>
+<p>We fine-tuned <strong>MERT-v1-330M</strong> (<em>Music undERstanding model with large-scale self-supervised Training</em>) for multi-label instrument recognition:</p>
+
+<ul>
+  <li><strong>Learnable Layer Aggregation:</strong> Instead of relying exclusively on the final transformer layer, hidden states across all MERT layers are combined via a learnable weighted sum to capture both low-level timbral cues and high-level musical structure.</li>
+  <li><strong>Multi-Label Classification Head:</strong> A two-layer neural network maps aggregated embeddings to logits for all 10 classes, trained with Binary Cross-Entropy with Logits Loss:</li>
+</ul>
+
+\[\mathcal{L} = -\frac{1}{C}\sum_{i=1}^{C}\Big[y_i \log(\sigma(\hat{y}_i)) + (1 - y_i)\log(1 - \sigma(\hat{y}_i))\Big]\]
+
+<ul>
+  <li><strong>Training Setup:</strong> Full fine-tuning for 10 epochs using AdamW ($\text{lr} = 1 \times 10^{-4}$, batch size 16) on 50,000 synthetic polyphonic mixtures, evaluated on 491 real-world polyphonic excerpts verified by two independent annotators.</li>
+</ul>
+
+<hr />
+
+<h2 id="experimental-results">Experimental Results</h2>
+
+<h3 id="augmentation-strategy-comparison">Augmentation Strategy Comparison</h3>
+<p>To isolate the impact of tonal vs. rhythmic coherence, we compared four training configurations on the real-world test set:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Augmentation Strategy</th>
+      <th style="text-align: center">Accuracy</th>
+      <th style="text-align: center">ROC-AUC</th>
+      <th style="text-align: center">F1-Score</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">Random Mixing</td>
+      <td style="text-align: center">0.794</td>
+      <td style="text-align: center">0.750</td>
+      <td style="text-align: center">0.606</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">BPM-Only Alignment</td>
+      <td style="text-align: center">0.807</td>
+      <td style="text-align: center">0.764</td>
+      <td style="text-align: center">0.617</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Dastgah-Only Alignment</strong></td>
+      <td style="text-align: center"><strong>0.841</strong></td>
+      <td style="text-align: center">0.780</td>
+      <td style="text-align: center"><strong>0.669</strong></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Dastgah + BPM Alignment</strong></td>
+      <td style="text-align: center">0.823</td>
+      <td style="text-align: center"><strong>0.795</strong></td>
+      <td style="text-align: center">0.652</td>
+    </tr>
+  </tbody>
+</table>
+
+<ul>
+  <li><strong>Tonal coherence (<em>Dastgah</em>) is the primary driver</strong> of accuracy (<strong>0.841</strong>) and F1-score (<strong>0.669</strong>), outperforming BPM-only alignment across every metric.</li>
+  <li><strong>Combining <em>Dastgah</em> + BPM yields the highest ROC-AUC (0.795)</strong>, confirming complementary benefits between modal consistency and rhythmic synchronization across decision thresholds.</li>
+</ul>
+
+<h3 id="per-instrument-recognition-accuracy-dastgah--bpm--dastgah">Per-Instrument Recognition Accuracy (<code class="language-plaintext highlighter-rouge">Dastgah + BPM</code> / <code class="language-plaintext highlighter-rouge">Dastgah</code>)</h3>
+<p>Across individual classes on real-world polyphonic audio, the models achieve strong recognition across both traditional Persian and Western instruments—led by <strong>Avaz</strong> (0.908 / 0.929), <strong>Violin</strong> (0.906 / 0.923), <strong>Daaf</strong> (0.870 / 0.847), <strong>Kamancheh</strong> (0.866 / 0.882), <strong>Santur</strong> (0.859 / 0.823), and <strong>Sitar</strong> (0.711 / 0.859).</p>
+
+<h3 id="adaptation-ablation-study">Adaptation Ablation Study</h3>
+<p>Comparing parameter-efficient adaptation against full fine-tuning on <code class="language-plaintext highlighter-rouge">Dastgah + BPM</code>:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Training Strategy</th>
+      <th style="text-align: center">ROC-AUC</th>
+      <th style="text-align: center">Accuracy</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">Frozen MERT Encoder (Head Only)</td>
+      <td style="text-align: center">0.757</td>
+      <td style="text-align: center">0.779</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">LoRA Fine-Tuning ($\text{rank} = 16$)</td>
+      <td style="text-align: center">0.777</td>
+      <td style="text-align: center">0.795</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Full Fine-Tuning (Encoder + Head)</strong></td>
+      <td style="text-align: center"><strong>0.795</strong></td>
+      <td style="text-align: center"><strong>0.823</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Updating the entire MERT encoder consistently outperforms frozen features and LoRA, highlighting the value of adapting acoustic representations to non-Western timbres and microtonal textures.</p>
+
+<hr />
+
+<h2 id="citation">Citation</h2>
+
+<div class="language-bibtex highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">esfangereh2025persian</span><span class="p">,</span>
+  <span class="na">title</span><span class="p">=</span><span class="s">{Persian Musical Instruments Classification Using Polyphonic Data Augmentation}</span><span class="p">,</span>
+  <span class="na">author</span><span class="p">=</span><span class="s">{Esfangereh, Diba Hadi and Sameti, Mohammad Hossein and Moridani, Sepehr Harfi and Javidpour, Leili and Baghshah, Mahdieh Soleymani}</span><span class="p">,</span>
+  <span class="na">booktitle</span><span class="p">=</span><span class="s">{NeurIPS 2025 Workshop: AI for Music}</span><span class="p">,</span>
+  <span class="na">year</span><span class="p">=</span><span class="s">{2025}</span><span class="p">,</span>
+  <span class="na">eprint</span><span class="p">=</span><span class="s">{2511.05717}</span><span class="p">,</span>
+  <span class="na">archivePrefix</span><span class="p">=</span><span class="s">{arXiv}</span><span class="p">,</span>
+  <span class="na">primaryClass</span><span class="p">=</span><span class="s">{cs.SD}</span>
+<span class="p">}</span>
+</code></pre></div></div>
+
+        </div>
+      </article>
+    </main>
+    <div class="footer">
+  <div>
+    © 2026 Diba Hadi Esfangereh · Built with Jekyll ·
+    <a href="/feed.xml">RSS</a>
+  </div>
+</div>
+
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    }
+  };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  </body>
+</html>
