@@ -63,7 +63,7 @@ custom_css: cv
         <div class="cv-item-header">
           <div>
             <h3 class="cv-item-title">Research Intern · IRCAM</h3>
-            <div class="cv-item-subtitle">Analysis and Synthesis Team . Supervised by Axel Roebel</div>
+            <div class="cv-item-subtitle">Analysis and Synthesis Team · Supervised by Axel Roebel</div>
           </div>
           <div class="cv-item-date">July. 2025 – Present · Paris</div>
         </div>
@@ -134,27 +134,6 @@ custom_css: cv
     </div>
   </section>
 
-  <!-- Work Experience -->
-  <section class="cv-section">
-    <h2 class="cv-section-title">Work Experience</h2>
-
-    <div class="card cv-card">
-      <div class="card-pad">
-        <div class="cv-item-header">
-          <div>
-            <h3 class="cv-item-title">Artificial Intelligence Programmer · PARSA</h3>
-            <div class="cv-item-subtitle">Computer Vision & Deep Learning</div>
-          </div>
-          <div class="cv-item-date">2024 – 2025 · Tehran</div>
-        </div>
-        <ul class="cv-bullets">
-          <li>Developed a program for recognizing car license plates within a large database of images using classical computer vision methods.</li>
-          <li>Designed and developed a segmentation model to accurately identify and segment safe keys from images, enhancing security and accessibility.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
   <!-- Teaching Experience -->
   <section class="cv-section">
     <h2 class="cv-section-title">Teaching Experience</h2>
@@ -201,9 +180,9 @@ custom_css: cv
     <div class="skills-grid">
       <div class="card cv-card">
         <div class="card-pad">
-          <div class="skill-category">Programming & ML</div>
+          <div class="skill-category">Programming</div>
           <div class="skill-tags">
-            <span>Python</span><span>PyTorch</span><span>C/C++</span><span>Java</span><span>MIPS Assembly</span><span>NumPy</span><span>OpenCV</span><span>PyQt</span>
+            <span>Python</span><span>PyTorch</span><span>C/C++</span><span>Java</span><span>MIPS Assembly</span><span>NumPy</span><span>OpenCV</span><span>Puredata</span>
           </div>
         </div>
       </div>
@@ -221,7 +200,7 @@ custom_css: cv
         <div class="card-pad">
           <div class="skill-category">Music & Athletics</div>
           <div class="skill-tags">
-            <span>Guitar</span><span>Violin</span><span>Piano</span><span>Persian Traditional Singing</span><span>Ballet</span><span>Mountain Climbing</span>
+            <span>Guitar</span><span>Piano</span><span>Persian Traditional Singing</span><span>Ballet</span><span>Mountain Climbing</span>
           </div>
         </div>
       </div>

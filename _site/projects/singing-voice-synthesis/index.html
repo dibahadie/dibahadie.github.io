@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Multi-Singer Multi-lingual Singing Voice Synthesis | Diba Hadi Esfangereh</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Multi-Singer Multi-lingual Singing Voice Synthesis" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Scope and Context of this Internship" />
+<meta property="og:description" content="Scope and Context of this Internship" />
+<link rel="canonical" href="http://localhost:4000/projects/singing-voice-synthesis/" />
+<meta property="og:url" content="http://localhost:4000/projects/singing-voice-synthesis/" />
+<meta property="og:site_name" content="Diba Hadi Esfangereh" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="Multi-Singer Multi-lingual Singing Voice Synthesis" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Scope and Context of this Internship","headline":"Multi-Singer Multi-lingual Singing Voice Synthesis","url":"http://localhost:4000/projects/singing-voice-synthesis/"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="stylesheet" href="/assets/css/main.css?v=1797931252">
+    <link rel="stylesheet" href="/assets/css/blog-post.css?v=1797931252">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']],
+          processEscapes: true,
+          processEnvironments: true
+        },
+        options: {
+          skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+        }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  </head>
+  <body class="site-wrapper">
+    <nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="/">Diba Hadi Esfangereh</a>
+    <div class="nav-links">
+      <a href="/" class="">Home</a>
+      <a href="/projects/" class="active">Projects</a>
+      <a href="/blog/" class="">Blog</a>
+      <a href="/music/" class="">My Music</a>
+      <!-- <a href="/notebooks/" class="">Notebooks</a> -->
+      <a href="/contact/" class="">Contact</a>
+      <a href="/cv/" class="">CV</a>
+    </div>
+  </div>
+</nav>
+
+    <main class="container content-area reveal-card">
+      <article class="post-content">
+        <header class="post-header">
+          <a href="/projects/" class="back-link">
+            <i class="fa-solid fa-arrow-left-long"></i> Back to Projects
+          </a>
+          <div class="post-meta" style="color: var(--accent-cyan); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px;">
+            Research Internship at IRCAM · Ongoing
+          </div>
+          <h1 class="post-title">Multi-Singer Multi-lingual Singing Voice Synthesis</h1>
+          
+            <div class="post-meta" style="margin-top: 8px;">Diba Hadi Esfangereh</div>
+          
+          <div style="display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap;">
+            
+            
+              <a href="https://github.com/dibahadie/Amplify-Preprocessing-Pipeline" class="action-pill" target="_blank" rel="noopener">
+                <i class="fa-solid fa-code"></i> Code
+              </a>
+            
+            
+          </div>
+        </header>
+        <div class="post-body">
+          <h2 id="scope-and-context-of-this-internship">Scope and Context of this Internship</h2>
+
+<p>Singing Voice Synthesis (SVS) aims to generate natural, expressive singing vocals conditioned on musical scores (lyrics, pitch, and note durations) and acoustic control parameters. Unlike conventional Text-to-Speech (TTS), SVS requires precise modeling of wide pitch ranges, sustained vowels, vibrato, and subtle expressive articulations such as breath sounds.</p>
+
+<p>This internship was conducted within the Sound Analysis and Synthesis team at IRCAM, focusing on advancing controllable singing synthesis powered by the FastVGAN architecture. Specifically, the internship spans the full lifecycle of applied audio machine learning: curating and aligning multi-singer datasets, extending synthesis capabilities from Mandarin Chinese to multilingual settings, modeling natural breath events, and building an interactive user interface for controllable synthesis.</p>
+
+<h2 id="demo">Demo</h2>
+
+<div class="svs-demo-table-wrap">
+  <table class="svs-demo-table">
+    <thead>
+      <tr>
+        <th>Sample</th>
+        <th>Original</th>
+        <th>Dereverberized</th>
+        <th>Generated</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Sample 1</strong><br /><small>Mandarin · Singer A</small></td>
+        <td>
+          <audio controls="" preload="none">
+            <source src="/assets/audio/svs/sample1_original.flac" type="audio/flac" />
+          </audio>
+        </td>
+        <td>
+          <audio controls="" preload="none">
+            <source src="/assets/audio/svs/sample1_dereverb.flac" type="audio/flac" />
+          </audio>
+        </td>
+        <td>
+          <audio controls="" preload="none">
+            <source src="/assets/audio/svs/sample1_generated.wav" type="audio/wav" />
+          </audio>
+        </td>
+      </tr>
+      <tr>
+        <td><strong>Sample 2</strong><br /><small>Mandarin · Singer B</small></td>
+        <td>
+          <audio controls="" preload="none">
+            <source src="/assets/audio/svs/sample2_original.flac" type="audio/flac" />
+          </audio>
+        </td>
+        <td>
+          <audio controls="" preload="none">
+            <source src="/assets/audio/svs/sample2_dereverb.flac" type="audio/flac" />
+          </audio>
+        </td>
+        <td>
+          <audio controls="" preload="none">
+            <source src="/assets/audio/svs/sample2_generated.wav" type="audio/wav" />
+          </audio>
+        </td>
+      </tr>
+      <tr>
+        <td><strong>Sample 3</strong><br /><small>Multilingual · Singer C</small></td>
+        <td>
+          <audio controls="" preload="none">
+            <source src="/assets/audio/svs/sample3_original.flac" type="audio/flac" />
+          </audio>
+        </td>
+        <td>
+          <audio controls="" preload="none">
+            <source src="/assets/audio/svs/sample3_dereverb.flac" type="audio/flac" />
+          </audio>
+        </td>
+        <td>
+          <audio controls="" preload="none">
+            <source src="/assets/audio/svs/sample3_generated.wav" type="audio/wav" />
+          </audio>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="main-contributions">Main Contributions</h2>
+
+<p>The primary contributions achieved during this internship are summarized as follows:</p>
+
+<ul>
+  <li><strong>Chinese Singing Voice Synthesis Pipeline:</strong> Extended an existing Mandarin SVS workflow built on OpenSinger and M4Singer, introducing standardized dataset creation scripts, improved alignment handling, and refined model training and evaluation protocols.</li>
+  <li><strong>Multilingual Singing Voice Synthesis:</strong> Expanded the data processing and acoustic modeling framework to support multilingual singing synthesis, unifying phonetic representations and training modles across multiple languages.</li>
+  <li><strong>Automated Breath Detection:</strong> Integrated a breath detection pipeline capable of identifying, segmenting, and annotating breath events in vocal recordings to improve the naturalness of synthesized performances.</li>
+  <li><strong>FastVGAN Graphical User Interface (GUI):</strong> Developed an interactive desktop/web application allowing users to work with FastVGAN for SVS.</li>
+</ul>
+
+<h2 id="main-challenges">Main Challenges</h2>
+
+<p>Several technical challenges shaped the methodology of this work:</p>
+
+<ul>
+  <li><strong>Heterogeneous Corpus Annotations:</strong> Public singing corpora vary significantly in annotation granularity. For example, while M4Singer provides manually verified musical scores and lyric alignments, OpenSinger lacks native score annotations, requiring careful alignment and harmonization strategies.</li>
+  <li><strong>Cross-Lingual Phonetic Alignment:</strong> Extending SVS to multilingual data introduces discrepancies in phoneme inventories, syllable structures, and duration distributions across languages.</li>
+  <li><strong>Expressive Micro-Events (Breaths):</strong> Breath sounds are low-energy, non-pitched acoustic events that are frequently misclassified as silence or noise during automated segmentation, yet their omission degrades perceptual realism.</li>
+  <li><strong>Low-Latency Interactive Control:</strong> Exposing fine-grained acoustic control parameters inside a responsive GUI requires tight synchronization between inference backends, audio playback buffers, and parameter visualization.</li>
+</ul>
+
+        </div>
+      </article>
+    </main>
+    <div class="footer">
+  <div>
+    © 2026 Diba Hadi Esfangereh · Built with Jekyll ·
+    <a href="/feed.xml">RSS</a>
+  </div>
+</div>
+
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    }
+  };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  </body>
+</html>
