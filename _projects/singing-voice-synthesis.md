@@ -31,7 +31,7 @@ This internship was conducted within the Sound Analysis and Synthesis team at IR
     </thead>
     <tbody>
       <tr>
-        <td><strong>Sample 1</strong><br><small>English · Singer A</small></td>
+        <td><small>English</small></td>
         <td>
           <audio controls preload="none">
             <source src="{{ '/assets/audio/svs/sample1_original.flac' | relative_url }}" type="audio/flac">
@@ -49,7 +49,7 @@ This internship was conducted within the Sound Analysis and Synthesis team at IR
         </td>
       </tr>
       <tr>
-        <td><strong>Sample 2</strong><br><small>French · Singer B</small></td>
+        <td><small>French</small></td>
         <td>
           <audio controls preload="none">
             <source src="{{ '/assets/audio/svs/sample2_original.flac' | relative_url }}" type="audio/flac">
@@ -67,7 +67,7 @@ This internship was conducted within the Sound Analysis and Synthesis team at IR
         </td>
       </tr>
       <tr>
-        <td><strong>Sample 3</strong><br><small>English · Singer C</small></td>
+        <td><small>English</small></td>
         <td>
           <audio controls preload="none">
             <source src="{{ '/assets/audio/svs/sample3_original.flac' | relative_url }}" type="audio/flac">
