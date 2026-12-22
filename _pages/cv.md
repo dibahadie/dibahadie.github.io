@@ -62,6 +62,21 @@ custom_css: cv
       <div class="card-pad">
         <div class="cv-item-header">
           <div>
+            <h3 class="cv-item-title">Research Intern · IRCAM</h3>
+            <div class="cv-item-subtitle">Analysis and Synthesis Team . Supervised by Axel Roebel</div>
+          </div>
+          <div class="cv-item-date">July. 2025 – Present · Paris</div>
+        </div>
+        <ul class="cv-bullets">
+          <li>Working on controllable singing voice synthesis in multilingual settings.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card cv-card">
+      <div class="card-pad">
+        <div class="cv-item-header">
+          <div>
             <h3 class="cv-item-title">Research Assistant · University of California, Los Angeles</h3>
             <div class="cv-item-subtitle">Statistical and Relational Artificial Intelligence Lab · Supervised by Prof. Guy Van den Broeck</div>
           </div>
