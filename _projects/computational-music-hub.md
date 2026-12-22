@@ -3,7 +3,7 @@ layout: project
 title: "Computational Persian Music Hub"
 authors: "Diba Hadi Esfangereh"
 venue: "Interactive Research & Pedagogical Hub"
-year: "2026"
+year: "Ongoing"
 order: 3
 featured: true
 pdf: ""
