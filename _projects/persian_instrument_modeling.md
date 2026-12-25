@@ -7,7 +7,7 @@ year: "Ongoing"
 order: 3
 featured: false
 pdf: ""
-code: "https://github.com/dibahadie/YOUR_REPO_NAME"
+code: "https://github.com/dibahadie/Persian-Instrument-Modeling"
 summary: "Building playable, real-time neural synthesizers for Persian classical instruments from heterogeneous recordings using Differentiable Digital Signal Processing"
 ---
 
