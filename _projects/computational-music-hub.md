@@ -4,7 +4,7 @@ title: "Computational Persian Music Hub"
 authors: "Diba Hadi Esfangereh"
 venue: "Interactive Research & Pedagogical Hub"
 year: "Ongoing"
-order: 3
+order: 4
 featured: true
 pdf: ""
 code: "https://open-persian-mir.github.io/"

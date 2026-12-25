@@ -4,7 +4,7 @@ title: "Culturally-Grounded MIR: A Survey"
 authors: "Diba Hadi Esfangereh"
 venue: "Personal Project"
 year: "Ongoing"
-order: 4
+order: 5
 featured: false
 pdf: ""
 code: "https://github.com/dibahadie/Culturally-Grounded-MIR"
