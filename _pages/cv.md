@@ -83,7 +83,7 @@ custom_css: cv
           <div class="cv-item-date">Dec. 2024 – Present · Remote</div>
         </div>
         <ul class="cv-bullets">
-          <li>Working on controllable LLM generation using copula modeling and Iterative Proportional Fitting Procedure (IPFP).</li>
+          <li>Working on copula modeling and Iterative Proportional Fitting Procedure (IPFP).</li>
         </ul>
       </div>
     </div>
